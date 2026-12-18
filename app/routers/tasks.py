@@ -69,7 +69,7 @@ async def update_task(title: str,
     
 
 @router.delete('/{uesr_id}/delete')
-async def delete_task(title: str,
+async def remove_task(title: str,
                       start_date: date = None,
                       user_id: uuid.UUID=Depends(get_current_user),
                       session=Depends(get_session)):

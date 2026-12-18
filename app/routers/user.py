@@ -33,7 +33,7 @@ async def register_user(user: UserCreate,
         raise
     
 
-@router.post('/logiin', response_model=Token)
+@router.post('/login', response_model=Token)
 async def login_user(user: UserBase,
                      session=Depends(get_session)):
     try:
